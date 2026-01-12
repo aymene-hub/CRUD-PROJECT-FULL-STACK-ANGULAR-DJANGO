@@ -1,0 +1,133 @@
+{
+  "hash": "722ecebd",
+  "configHash": "0e7ee873",
+  "lockfileHash": "bbc52229",
+  "browserHash": "3c551660",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "d6eb660f",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "632b6d19",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "98a6278c",
+      "needsInterop": false
+    },
+    "@angular/material/form-field": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/form-field.mjs",
+      "file": "@angular_material_form-field.js",
+      "fileHash": "82b062ea",
+      "needsInterop": false
+    },
+    "@angular/material/input": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/input.mjs",
+      "file": "@angular_material_input.js",
+      "fileHash": "40eccb4f",
+      "needsInterop": false
+    },
+    "@angular/material/icon": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/icon.mjs",
+      "file": "@angular_material_icon.js",
+      "fileHash": "65906cce",
+      "needsInterop": false
+    },
+    "@angular/material/button": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/button.mjs",
+      "file": "@angular_material_button.js",
+      "fileHash": "819693fd",
+      "needsInterop": false
+    },
+    "@angular/cdk/bidi": {
+      "src": "../../../../../../node_modules/@angular/cdk/fesm2022/bidi.mjs",
+      "file": "@angular_cdk_bidi.js",
+      "fileHash": "d3f175db",
+      "needsInterop": false
+    },
+    "@angular/cdk/text-field": {
+      "src": "../../../../../../node_modules/@angular/cdk/fesm2022/text-field.mjs",
+      "file": "@angular_cdk_text-field.js",
+      "fileHash": "8824fd19",
+      "needsInterop": false
+    },
+    "@angular/material/table": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/table.mjs",
+      "file": "@angular_material_table.js",
+      "fileHash": "147b59da",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "7e3a435f",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "4ffaebdd",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "bcf66aac",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-6GM62F3F": {
+      "file": "chunk-6GM62F3F.js"
+    },
+    "chunk-H7TLO2UX": {
+      "file": "chunk-H7TLO2UX.js"
+    },
+    "chunk-XM4UDBNV": {
+      "file": "chunk-XM4UDBNV.js"
+    },
+    "chunk-WB3TGB5P": {
+      "file": "chunk-WB3TGB5P.js"
+    },
+    "chunk-3FH5PU3R": {
+      "file": "chunk-3FH5PU3R.js"
+    },
+    "chunk-TOIATCBA": {
+      "file": "chunk-TOIATCBA.js"
+    },
+    "chunk-AUMF7QRL": {
+      "file": "chunk-AUMF7QRL.js"
+    },
+    "chunk-DJYVZJKD": {
+      "file": "chunk-DJYVZJKD.js"
+    },
+    "chunk-NGX5KMVR": {
+      "file": "chunk-NGX5KMVR.js"
+    },
+    "chunk-PJ732YQZ": {
+      "file": "chunk-PJ732YQZ.js"
+    },
+    "chunk-67SXKOIN": {
+      "file": "chunk-67SXKOIN.js"
+    },
+    "chunk-OM26KISL": {
+      "file": "chunk-OM26KISL.js"
+    },
+    "chunk-Y33GOKPJ": {
+      "file": "chunk-Y33GOKPJ.js"
+    },
+    "chunk-RWBF2KSE": {
+      "file": "chunk-RWBF2KSE.js"
+    },
+    "chunk-PUQFRUA2": {
+      "file": "chunk-PUQFRUA2.js"
+    }
+  }
+}
